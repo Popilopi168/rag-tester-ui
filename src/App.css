@@ -8,7 +8,8 @@ body {
 }
 
 .mobile-shell {
-  max-width: 420px;
+  max-width: 430px;
+  min-width: 420px;
   min-height: 100vh;
   margin: 0 auto;
   background: #ffffff;
