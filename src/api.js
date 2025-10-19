@@ -2,7 +2,7 @@
 import axios from "axios";
 
 // FastAPI backend address
-const API_BASE_URL = "https://fly.io/apps/capybara-ml-1/monitoring"
+const API_BASE_URL = "https://capybara-ml-1.fly.dev"
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
